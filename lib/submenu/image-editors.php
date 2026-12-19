@@ -58,7 +58,7 @@ if ( ! class_exists( 'WpssoTieSubmenuImageEditors' ) && class_exists( 'WpssoAdmi
 						'<td>' . $this->form->get_select( 'tie_wp_image_editors', $this->p->cf[ 'form' ][ 'editors' ],
 							$css_class = '', $css_id = '', $is_assoc = true ) . '</td>';
 
-					$table_rows[ 'tie_wp_image_adj_filter_prio' ] = $this->form->get_tr_hide( $in_view = 'basic', 'tie_wp_image_adj_filter_prio' ) .
+					$table_rows[ 'tie_wp_image_adj_filter_prio' ] = '' .
 						$this->form->get_th_html( _x( 'Image Adjust Filter Priority', 'option label', 'wpsso-tune-image-editors' ),
 							$css_class = '', 'tie_wp_image_adj_filter_prio' ) .
 						'<td>' . $this->form->get_input( 'tie_wp_image_adj_filter_prio', $css_class = 'medium' ) . '</td>';
@@ -129,25 +129,25 @@ if ( ! class_exists( 'WpssoTieSubmenuImageEditors' ) && class_exists( 'WpssoAdmi
 						'<td>' . $this->form->get_input( 'tie_imagick_compress_quality', $css_class = 'short' ) . ' ' .
 						sprintf( _x( '(recommended %1$s to %2$s)', 'option comment', 'wpsso-tune-image-editors' ), '90', '95' ) . '</td>';
 
-					$table_rows[ 'tie_imagick_sharpen_radius' ] = $this->form->get_tr_hide( $in_view = 'basic', 'tie_imagick_sharpen_radius' ) .
+					$table_rows[ 'tie_imagick_sharpen_radius' ] = '' .
 						$this->form->get_th_html( _x( 'Sharpening Radius', 'option label', 'wpsso-tune-image-editors' ),
 							$css_class = '', $css_id = 'tie_imagick_sharpen_radius' ) .
 						'<td>' . $this->form->get_input( 'tie_imagick_sharpen_radius', $css_class = 'short' ) . ' ' .
 						_x( '(recommended 0)', 'option comment', 'wpsso-tune-image-editors' ) . '</td>';
 
-					$table_rows[ 'tie_imagick_sharpen_sigma' ] = $this->form->get_tr_hide( $in_view = 'basic', 'tie_imagick_sharpen_sigma' ) .
+					$table_rows[ 'tie_imagick_sharpen_sigma' ] = '' .
 						$this->form->get_th_html( _x( 'Sharpening Sigma', 'option label', 'wpsso-tune-image-editors' ),
 							$css_class = '', $css_id = 'tie_imagick_sharpen_sigma' ) .
 						'<td>' . $this->form->get_input( 'tie_imagick_sharpen_sigma', $css_class = 'short' ) . ' ' .
 						sprintf( _x( '(recommended %1$s to %2$s)', 'option comment', 'wpsso-tune-image-editors' ), '0.5', '1.0' ) . '</td>';
 
-					$table_rows[ 'tie_imagick_sharpen_amount' ] = $this->form->get_tr_hide( $in_view = 'basic', 'tie_imagick_sharpen_amount' ) .
+					$table_rows[ 'tie_imagick_sharpen_amount' ] = '' .
 						$this->form->get_th_html( _x( 'Sharpening Amount', 'option label', 'wpsso-tune-image-editors' ),
 							$css_class = '', $css_id = 'tie_imagick_sharpen_amount' ) .
 						'<td>' . $this->form->get_input( 'tie_imagick_sharpen_amount', $css_class = 'short' ) . ' ' .
 						sprintf( _x( '(recommended %1$s to %2$s)', 'option comment', 'wpsso-tune-image-editors' ), '0.8', '1.2' ) . '</td>';
 
-					$table_rows[ 'tie_imagick_sharpen_threshold' ] = $this->form->get_tr_hide( $in_view = 'basic', 'tie_imagick_sharpen_threshold' ).
+					$table_rows[ 'tie_imagick_sharpen_threshold' ] = '' .
 						$this->form->get_th_html( _x( 'Sharpening Threshold', 'option label', 'wpsso-tune-image-editors' ),
 							$css_class = '', $css_id = 'tie_imagick_sharpen_threshold' ) .
 						'<td>' . $this->form->get_input( 'tie_imagick_sharpen_threshold', $css_class = 'short' ) . ' ' .
